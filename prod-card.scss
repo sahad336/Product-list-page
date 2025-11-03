@@ -1,0 +1,25 @@
+@import 'base.scss';
+
+.card {
+  width: 250px;
+  @include box-shadow();
+  text-align: center;
+
+  .dress-name {
+    margin-top: 15px;
+  }
+
+  footer {
+    @extend .footer-base;
+  }
+}
+
+.footer-base {
+  background-color:$footerbgcolor;
+  width: 250px;
+  height: 40px;
+  margin-top: 24px;
+  color: aliceblue;
+  align-content: center;
+  font-family: monospace;
+}

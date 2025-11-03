@@ -1,0 +1,45 @@
+$footerbgcolor:rgb(0, 0, 0);
+
+@mixin box-shadow($value: 0px 0px 15px #aaa) {
+  box-shadow: $value;
+}
+
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  height: 220px;
+  width: 250px;
+}
+
+p {
+  margin-top: 5px;
+  font-family: monospace;
+  color: #7a7777;
+}
+
+span {
+  display: inline-block;
+  margin-top: 15px;
+  font-family: sans-serif;
+}
+
+.box {
+  padding: 30px 14px;
+  @include flex-center;
+  flex-wrap: wrap;
+  gap: 73px;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}

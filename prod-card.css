@@ -1,0 +1,55 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  height: 220px;
+  width: 250px;
+}
+
+p {
+  margin-top: 5px;
+  font-family: monospace;
+  color: #7a7777;
+}
+
+span {
+  display: inline-block;
+  margin-top: 15px;
+  font-family: sans-serif;
+}
+
+.box {
+  padding: 30px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 73px;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.card {
+  width: 250px;
+  box-shadow: 0px 0px 15px #aaa;
+  text-align: center;
+}
+.card .dress-name {
+  margin-top: 15px;
+}
+.footer-base, .card footer {
+  background-color: rgb(0, 0, 0);
+  width: 250px;
+  height: 40px;
+  margin-top: 24px;
+  color: aliceblue;
+  align-content: center;
+  font-family: monospace;
+}
+
+/*# sourceMappingURL=prod-card.css.map */

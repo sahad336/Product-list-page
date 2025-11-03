@@ -1,0 +1,22 @@
+@import 'base.scss';
+
+header {
+  margin: auto;
+  width: 98%;
+  height: 60px;
+  @include box-shadow();
+  @include flex-center;
+  justify-content: flex-start;
+  margin-top: 10px;
+
+  .title {
+    font-weight: bold;
+    margin-left: 8px;
+    text-transform: uppercase;
+  }
+
+  .star-icon {
+    margin-left: 20px;
+    font-size: xx-small;
+  }
+}
